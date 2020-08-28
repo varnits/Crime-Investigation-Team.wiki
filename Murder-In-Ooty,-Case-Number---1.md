@@ -15,8 +15,8 @@ Mahesh is found murdered in ooty, TamilNadu where he was attending, the marriage
 72 Hours
 
 ## Moves Allowed
-Enquiry - Unlimited
-Investigation - 2
-Interrogation -2
-Search - Not Enabled for this case
+* Enquiry - Unlimited
+* Investigation - 2
+* Interrogation -2
+* Search - Not Enabled for this case
  
