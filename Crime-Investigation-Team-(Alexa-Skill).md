@@ -22,5 +22,15 @@ You can listen to the enquiry of a person by saying"enquire "person's name""
 
 * ** Accuse : ** Accusations can be made only once in the game. so they should be made only when there is plenty of evidence against the accused. You can accuse by saying "I would like to accuse "person's name ""
 
+# Utterances
+* "Alexa, open Crime Investigation Team "
+* "Alexa, I want to solve {case number} "
+* "Alexa, enquire{name of the person} "
+* "Alexa, investigate{name of the person} "
+* "Alexa, interrogate{name of the person} "
+* "Alexa, search{object}"
+* "Alexa, how much time is left "
+* "Alexa, what actions are available for this case "
+
 # Cases
-** [Murder In Ooty - Case No. 1](https://github.com/varnits/Crime-Investigation-Team/wiki/Murder-In-Ooty,-Case-Number---1)
+* [Murder In Ooty - Case No. 1](https://github.com/varnits/Crime-Investigation-Team/wiki/Murder-In-Ooty,-Case-Number---1)
