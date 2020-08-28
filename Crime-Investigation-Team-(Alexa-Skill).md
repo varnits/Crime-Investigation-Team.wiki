@@ -30,6 +30,6 @@ You can listen to the enquiry of a person by saying"enquire "person's name""
 * "Alexa, search{object}"
 * "Alexa, how much time is left "
 * "Alexa, what actions are available for this case "
-
+* "Alexa, list all the people"
 # Cases
 * [Murder In Ooty - Case No. 1](https://github.com/varnits/Crime-Investigation-Team/wiki/Murder-In-Ooty,-Case-Number---1)
