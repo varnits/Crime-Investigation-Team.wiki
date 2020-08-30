@@ -7,7 +7,7 @@ Mahesh is found murdered in ooty, TamilNadu where he was attending, the marriage
 * Samar(Mahesh's Son) 
 * Sameer (Mahesh's Business partner)
 * Karan (Mahesh' Friend Karan)
-* Bride
+* Jaya (The Bride)
 * Ram (Bride's Father)
 * Yashoda(Bride's Mother)
 
