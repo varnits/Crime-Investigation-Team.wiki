@@ -7,7 +7,7 @@ You can play this game by enabling the Crime Investigation Skill from the Alexa 
 
 * You can choose the case by saying "I want to solve {case. no}".
 
-* Hear out the scenario of the crime scene and some other points that are revealed from the initial investigation. You can then decide to move onto enquiry or investigate, interrogate or search in order to solve the case. Each of these actions come at a cost and to solve the case in minimum time you must try to use minimum actions to solve this case. With each case you get a fixed amount of maximum time during which you have to solve the case. Also in each round all your actions except enquiry are limited.
+* Hear out the scenario of the crime scene and some other points that are revealed from the initial investigation. You can then decide to move onto enquiry or investigate, interrogate or search in order to solve the case. Each of these actions come at a cost and to solve the case in minimum time, you must try to use minimum actions to solve this case. With each case you get a fixed amount of maximum time during which you have to solve the case. Also in each round all your actions except enquiry are limited.
 
 ## Actions
 *  **Enquiry :**  It takes 6 hours to enquire the entire list of people involved. 
