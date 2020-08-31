@@ -29,8 +29,10 @@ You can listen to the enquiry of a person by saying"enquire {person's name}"
 * "I would like to investigate{name of the person} "
 * "I would like to interrogate{name of the person} "
 * "I would like to search{object}"
+* "I would like to accuse{name of the person}"
 * "what actions are available for this case "
 * "list all the people"
 * "How Much Time is left?"
+* "How to play"
 # Cases
 * [Murder In Ooty - Case No. 1](https://github.com/varnits/Crime-Investigation-Team/wiki/Murder-In-Ooty,-Case-Number---1)
