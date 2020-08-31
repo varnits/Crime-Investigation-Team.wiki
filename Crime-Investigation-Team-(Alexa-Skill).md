@@ -9,6 +9,7 @@ You can play this game by enabling the Crime Investigation Skill from the Alexa 
 
 * Hear out the scenario of the crime scene and some other points that are revealed from the initial investigation. You can then decide to move onto enquiry or investigate, interrogate or search in order to solve the case. Each of these actions come at a cost and to solve the case in minimum time, you must try to use minimum actions to solve this case. With each case you get a fixed amount of maximum time during which you have to solve the case. Also in each round all your actions except enquiry are limited.
 * If you have used one action on somebody you can always revisit the notes at any point without losing any more time
+* In every case you can only accuse once, so it is advisable to accuse someone when you have evidence against them.  
 ## Actions
 *  **Enquiry :**  It takes 6 hours to enquire the entire list of people involved. If you have enquired one person you will lose 6 hours and you can enquire others without losing any more time 
 You can listen to the enquiry of a person by saying"enquire {person's name}"
